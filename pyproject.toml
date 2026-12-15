@@ -9,7 +9,7 @@ description = "AI-powered MCP server for automated code development with Claude 
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Maruthi Prithivi", email = "maruthiprithivi@gmail.com"}
+    {name = "Maruthi Prithivi", email = "7231702+maruthiprithivi@users.noreply.github.com"}
 ]
 keywords = ["mcp", "ai", "claude", "code-generation", "automation", "moonshot", "openai"]
 classifiers = [

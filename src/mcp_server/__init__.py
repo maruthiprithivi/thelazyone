@@ -7,7 +7,7 @@ AI-powered code development capabilities with Claude Code integration.
 
 __version__ = "0.0.1"
 __author__ = "Maruthi Prithivi"
-__email__ = "maruthiprithivi@gmail.com"
+__email__ = "7231702+maruthiprithivi@users.noreply.github.com"
 __description__ = "AI-powered MCP server for automated code development"
 
 from .server import MCPServer
